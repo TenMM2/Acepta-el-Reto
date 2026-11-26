@@ -16,7 +16,6 @@ public class Ej369arena {
         int uwu;  
         do
         { 
-            System.out.println("putos numeros");
             uwu = sc.nextInt();
             if (uwu != 0 & uwu <= 1000)
             {
